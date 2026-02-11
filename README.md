@@ -1,4 +1,4 @@
-# FórumHub — API REST com Spring Boot
+# FórumHub 
 
 Projeto desenvolvido como desafio Back-End da **Alura**, com o objetivo de construir uma API REST completa para gerenciamento de tópicos de um fórum.
 A aplicação simula o funcionamento do fórum da plataforma, permitindo que usuários criem, consultem, atualizem e excluam tópicos, com autenticação e segurança via **JWT**.
